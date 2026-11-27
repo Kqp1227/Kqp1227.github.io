@@ -97,11 +97,9 @@ Yuanbo Guo\*, Zheyu Yan\*, Xiaoting Yu, **Qingpeng Kong**, Joy C. Xie, Dewen Zen
 - *2024.03* Northeastern University First-class Scholarship.
 - *2023.09* Second Place, Fair and Intelligent Embedded System Challenge at 19th ACM/IEEE EMBEDDED SYSTEMS WEEK.
 - *2023.09* Northeastern University Outstanding Students.
-- *2022.09* National scholarship.
 - *2022.09* Northeastern University Outstanding Student Medal Award.
 - *2022.09* Northeastern University First-class Scholarship.
 - *2022.09* Northeastern University Outstanding Students Pioneer.
-- *2021.09* National scholarship.
 - *2021.09* Northeastern University First-class Scholarship.
 - *2021.09* Northeastern University Outstanding Students Pioneer.
   
